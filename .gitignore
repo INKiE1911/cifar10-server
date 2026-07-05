@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# AWS keys - never commit these
+*.pem
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local test artifacts
+*.png
+!model/test_image.png
